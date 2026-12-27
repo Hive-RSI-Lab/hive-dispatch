@@ -1,6 +1,6 @@
 # dispatch
 
-**This is for the older Go Hive.** It doesn't work with a Hive from the public installer.
+**This is for the older Go Hive.** It doesn't work with a Hive from [the public installer](https://github.com/ihsan-sa/hive).
 
 An optional Hive module that runs some of the Hive's agent turns on another machine the person owns (first: iiks1), so an idle machine takes work when the main one is strained.
 
